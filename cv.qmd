@@ -13,7 +13,7 @@ PhD student, Department of Statistics, Rutgers University.
 
 ### Education
 
-2025–present: PhD in Statistics, Rutgers University, advised by [Matteo Bonvini](https://www.matteobonvini.com/) and [Pierre Bellec](https://bellecp.github.io/).\
+2025–present: PhD in Statistics, Rutgers University, advised by [Matteo Bonvini](https://www.matteobonvini.com/).\
 2025: MS in Statistics, Seoul National University, South Korea, advised by Kwonsang Lee.\
 2023: BS in Statistics and Actuarial Science, Soongsil University, South Korea. (Leave for mandatory military service, 2018–2020.)
 
@@ -23,6 +23,7 @@ PhD student, Department of Statistics, Rutgers University.
 
 ### Talks
 
+- "Optimal estimation and robust inference in longitudinal causal models". American Causal Inference Conference (ACIC), Pittsburgh, PA. Feb 2027.
 - "Mixing Samples to Address Weak Overlap in Causal Inference." Euro Causal Inference Meeting (EuroCIM), Ghent, Belgium. April 2025.
 - "Mixing Samples to Address Weak Overlap in Causal Inference." Korean Causal Inference Symposium, Gyeonggi, South Korea. July 2024.
 
@@ -49,6 +50,8 @@ PhD student, Department of Statistics, Rutgers University.
 
 ### Professional experience
 
+- Statistical Consultant, Rutgers University. Fall 2026.
+  - Stochastical modeling biomarkers and endpoints (Johnson & Johnson)
 - Statistical Consultant, Seoul National University. July 2023 – December 2024.
   - Treatment effect of pain neuroscience education on jaw pain (Korea University, College of Health Science).
   - Influence of VR games on exhibition features (Shingu University, Department of Digital Media).

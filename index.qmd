@@ -27,9 +27,7 @@ about:
     #   href: "https://github.com/YOUR-GITHUB-USERNAME"
 ---
 
-Hello, my name is Jaehyuk, but everyone calls me Jay. I am currently a second-year PhD student in the [Department of Statistics](https://statistics.rutgers.edu/) at [Rutgers University](https://www.rutgers.edu/). I am fortunate to be advised by Professor [Matteo Bonvini](https://www.matteobonvini.com/) and Professor [Pierre Bellec](https://bellecp.github.io/).
-
-My research interests fall into two strands: **nonparametric causal inference** and **uncertainty quantification for iterative algorithms**.
+Hello, I am currently a second-year PhD student in the [Department of Statistics](https://statistics.rutgers.edu/) at [Rutgers University](https://www.rutgers.edu/). I am fortunate to be advised by Professor [Matteo Bonvini](https://www.matteobonvini.com/). My current research interest is mainly **nonparametric causal inference** and **algorithmic inference**. I am looking out for scientific field where I can apply my statistical thinking with. Please let me know if you are interested!
 
 Before coming to Rutgers, I finished my Master's at Seoul National University, where I had the privilege of working under Professor [Kwonsang Lee](https://causal.snu.ac.kr/).
 

@@ -24,6 +24,7 @@ PhD student, Department of Statistics, Rutgers University.
 ### Talks
 
 - "Optimal estimation and robust inference in longitudinal causal models". American Causal Inference Conference (ACIC), Pittsburgh, PA. Feb 2027.
+- "Introduction to causal inference". STAT 486 Guest Lecture (Rutgers), Piscataway, NJ. Nov 2026.
 - "Mixing Samples to Address Weak Overlap in Causal Inference." Euro Causal Inference Meeting (EuroCIM), Ghent, Belgium. April 2025.
 - "Mixing Samples to Address Weak Overlap in Causal Inference." Korean Causal Inference Symposium, Gyeonggi, South Korea. July 2024.
 
@@ -32,9 +33,21 @@ PhD student, Department of Statistics, Rutgers University.
 - Penn Causal Inference Summer Institute Scholarship, Philadelphia, PA. 2026.
 - Scholarship for Academic Excellence, Soongsil University. 2017.
 
-### Research experience
+### Service
 
-- Graduate Research Assistant, Causal Inference Laboratory, Seoul National University (advisor: Kwonsang Lee). March–June 2025. Causal effect of firefighting facility installation on housing fire mortality, in collaboration with the National Fire Agency of South Korea.
+- Reviewer for *Proceedings of the National Academy of Sciences* (PNAS).
+
+### Professional experience
+
+- Graduate Resarch Assistant, Seoul National University. Summer 2024.
+  - Causal effect of firefighting facility installation on housing fire mortality, in collaboration with the National Fire Agency of South Korea.
+- Statistical Consultant, Rutgers University. Fall 2026.
+  - Stochastical modeling biomarkers and endpoints (Johnson & Johnson)
+- Statistical Consultant, Seoul National University. July 2023 – December 2024.
+  - Treatment effect of pain neuroscience education on jaw pain (Korea University, College of Health Science).
+  - Influence of VR games on exhibition features (Shingu University, Department of Digital Media).
+- Freelance Software Engineer, Seoul. February 2020 – December 2022. 30+ projects in statistical analysis and software development (R, Python, MySQL).
+
 
 ### Teaching
 
@@ -43,19 +56,6 @@ PhD student, Department of Statistics, Rutgers University.
 - Instructor, *Mathematics for Machine Learning*, Hyundai Korea Shipbuilding & Offshore Engineering. Summer 2025.
 - Instructor, *Experiment in Statistics with R*, Seoul National University. Spring 2024.
 - Teaching Assistant, *Experiment in Statistics with R*, Seoul National University. Fall 2023.
-
-### Service
-
-- Reviewer for *Proceedings of the National Academy of Sciences* (PNAS).
-
-### Professional experience
-
-- Statistical Consultant, Rutgers University. Fall 2026.
-  - Stochastical modeling biomarkers and endpoints (Johnson & Johnson)
-- Statistical Consultant, Seoul National University. July 2023 – December 2024.
-  - Treatment effect of pain neuroscience education on jaw pain (Korea University, College of Health Science).
-  - Influence of VR games on exhibition features (Shingu University, Department of Digital Media).
-- Freelance Software Engineer, Seoul. February 2020 – December 2022. 30+ projects in statistical analysis and software development (R, Python, MySQL).
 
 ### Skills
 
